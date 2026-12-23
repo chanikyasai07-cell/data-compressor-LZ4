@@ -63,7 +63,7 @@ module testbench_lz4_comp;
     // ========================================================================
 
     localparam DATA_DIR =
-        "C:/Users/chani/Downloads/Compressor/calgary_hex_files";
+        "calgary_hex_files";
 
 
     // ========================================================================
